@@ -1,0 +1,11 @@
+README.md	2638 bytes
+notebooks/01_semantic_integration_and_data_preparation.ipynb	285189 bytes
+notebooks/02_taltech_external_evaluation.ipynb	75939 bytes
+outputs/README.md	180 bytes
+queries/CQ1.rq	586 bytes
+queries/CQ2.rq	574 bytes
+queries/CQ3.rq	588 bytes
+queries/CQ4.rq	406 bytes
+queries/CQ5.rq	658 bytes
+requirements.txt	56 bytes
+shapes/taltech_shacl_shapes_extended.ttl	7077 bytes

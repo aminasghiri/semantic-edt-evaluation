@@ -1,0 +1,145 @@
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix ex: <https://example.org/taltech-edt/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CO2PointShape a sh:NodeShape ;
+    sh:property [ sh:message "Each Brick sensing point must define its observed semantic property." ;
+            sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:message "Each Brick sensing point must retain its experimental spatial context." ;
+            sh:minCount 1 ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:maxCount 1 ;
+            sh:message "Each Brick sensing point must reference exactly one operational device." ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ],
+        [ sh:message "Each Brick sensing point must retain mapping provenance." ;
+            sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ] ;
+    sh:targetClass brick:CO2_Sensor .
+
+ex:ExperimentalSpatialContextShape a sh:NodeShape ;
+    sh:property [ sh:message "Experimental spatial context must reference a Brick room." ;
+            sh:minCount 1 ;
+            sh:path ex:referencesRoom ],
+        [ sh:hasValue false ;
+            sh:message "Experimental spatial context must remain explicitly non-factual." ;
+            sh:path ex:factualSensorLocationClaim ],
+        [ sh:message "Experimental spatial context must reference an IFC space." ;
+            sh:minCount 1 ;
+            sh:path ex:referencesIfcSpace ] ;
+    sh:targetClass ex:ExperimentalSpatialContext .
+
+ex:HumidityPointShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each Brick sensing point must reference exactly one operational device." ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ],
+        [ sh:message "Each Brick sensing point must retain its experimental spatial context." ;
+            sh:minCount 1 ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:message "Each Brick sensing point must define its observed semantic property." ;
+            sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:message "Each Brick sensing point must retain mapping provenance." ;
+            sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ] ;
+    sh:targetClass brick:Relative_Humidity_Sensor .
+
+ex:ObservationShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each SOSA observation must reference exactly one observed property." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path sosa:observedProperty ],
+        [ sh:message "Each SOSA observation must retain operational provenance." ;
+            sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:maxCount 1 ;
+            sh:message "Each SOSA observation must preserve its operational source UUID." ;
+            sh:minCount 1 ;
+            sh:path ex:sourceOperationalUUID ],
+        [ sh:datatype xsd:double ;
+            sh:maxCount 1 ;
+            sh:message "Each SOSA observation must have exactly one xsd:double numerical result." ;
+            sh:minCount 1 ;
+            sh:path sosa:hasSimpleResult ],
+        [ sh:maxCount 1 ;
+            sh:message "Each SOSA observation must preserve exactly one source measurement unit." ;
+            sh:minCount 1 ;
+            sh:path ex:sourceUnit ],
+        [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:message "Each SOSA observation must have exactly one valid xsd:dateTime resultTime." ;
+            sh:minCount 1 ;
+            sh:path sosa:resultTime ],
+        [ sh:maxCount 1 ;
+            sh:message "Each SOSA observation must reference exactly one semantic Brick point." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:observedBySemanticPoint ] ;
+    sh:targetClass sosa:Observation .
+
+ex:OperationalDeviceShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each operational device must have exactly one operational UUID." ;
+            sh:minCount 1 ;
+            sh:path ex:operationalUUID ],
+        [ sh:maxCount 1 ;
+            sh:message "Each operational device must have exactly one experimental spatial context." ;
+            sh:minCount 1 ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:message "Each operational device must retain a semantic-enrichment mapping." ;
+            sh:minCount 1 ;
+            sh:path ex:hasSemanticEnrichmentMapping ] ;
+    sh:targetClass ex:OperationalMonitoringDevice .
+
+ex:SemanticEnrichmentMappingShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each semantic-enrichment mapping must reference one operational device." ;
+            sh:minCount 1 ;
+            sh:path ex:mapsOperationalDevice ],
+        [ sh:message "Each semantic-enrichment mapping must provide a spatial context." ;
+            sh:minCount 1 ;
+            sh:path ex:providesSpatialContext ],
+        [ sh:message "Each semantic-enrichment mapping must explicitly state its mapping origin." ;
+            sh:minCount 1 ;
+            sh:path ex:mappingOrigin ],
+        [ sh:message "Each semantic-enrichment mapping must retain provenance from both operational and IFC sources." ;
+            sh:minCount 2 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:hasValue false ;
+            sh:maxCount 1 ;
+            sh:message "Experimental mappings must explicitly state factualSensorLocationClaim=false." ;
+            sh:minCount 1 ;
+            sh:path ex:factualSensorLocationClaim ] ;
+    sh:targetClass ex:SemanticEnrichmentMapping .
+
+ex:SemanticPointIdentityShape a sh:NodeShape ;
+    sh:property [ sh:in ( brick:Temperature_Sensor brick:Relative_Humidity_Sensor brick:CO2_Sensor ) ;
+            sh:maxCount 1 ;
+            sh:message "Each semantic sensing point linked to an operational device must have exactly one supported Brick sensor type." ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetSubjectsOf ex:representsMeasurementFrom .
+
+ex:TemperaturePointShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each Brick sensing point must reference exactly one operational device." ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ],
+        [ sh:message "Each Brick sensing point must define its observed semantic property." ;
+            sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:message "Each Brick sensing point must retain its experimental spatial context." ;
+            sh:minCount 1 ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:message "Each Brick sensing point must retain mapping provenance." ;
+            sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ] ;
+    sh:targetClass brick:Temperature_Sensor .
+
