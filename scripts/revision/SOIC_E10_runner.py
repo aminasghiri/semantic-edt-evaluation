@@ -285,7 +285,7 @@ def main(root,out=None):
 
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__)
- p.add_argument('root',nargs='?',default=str(Path.home()/'Desktop'/'Semantic layer'))
+ p.add_argument('root',nargs='?',default=str(Path(__import__("os").environ["EDT_WORKSPACE"]).expanduser().resolve()))
  p.add_argument('--output',default=None)
  args=p.parse_args()
  target=Path(args.output).expanduser().resolve() if args.output else Path(args.root).expanduser().resolve()/'SOIC_E10_temporal_results'
