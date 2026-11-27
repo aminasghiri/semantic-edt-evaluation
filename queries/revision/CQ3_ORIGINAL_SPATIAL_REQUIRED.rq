@@ -1,0 +1,9 @@
+PREFIX ex: <https://example.org/taltech-edt/>
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?obs ?value ?time ?semanticPoint ?device ?spatialContext WHERE {
+?obs a sosa:Observation ; sosa:hasSimpleResult ?value ; sosa:resultTime ?time ;
+ex:observedBySemanticPoint ?semanticPoint .
+?semanticPoint ex:representsMeasurementFrom ?device ; ex:experimentalSpatialContext ?spatialContext . }
