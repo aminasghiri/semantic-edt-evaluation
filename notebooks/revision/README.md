@@ -1,0 +1,3 @@
+# Revision notebooks and scripts
+
+Original experimental source files are retained without changes. E14R supersedes the earlier E14 implementation. The E10B notebook is supplied separately. Several notebooks contain an original absolute ROOT path and expect the original experimental workspace layout, input graphs, CSVs, shapes and runner files. Set ROOT to the actual workspace and restore the required inputs before running. These files are not yet a standalone runnable distribution. Scripts are located in scripts/revision; notebooks may expect copies in the workspace root. No experimental rerun was performed when packaging.
