@@ -1,3 +1,7 @@
 # Revision notebooks and scripts
 
-Original experimental source files are retained without changes. E14R supersedes the earlier E14 implementation. The E10B notebook is supplied separately. Several notebooks contain an original absolute ROOT path and expect the original experimental workspace layout, input graphs, CSVs, shapes and runner files. Set ROOT to the actual workspace and restore the required inputs before running. These files are not yet a standalone runnable distribution. Scripts are located in scripts/revision; notebooks may expect copies in the workspace root. No experimental rerun was performed when packaging.
+The revised notebooks and Python runners retain the experimental logic. Workspace paths were made configurable in the revised notebooks and E10 runner; notebook outputs were cleared during portability preparation. E14R supersedes the earlier E14 implementation.
+
+Activate the Python environment and set `EDT_WORKSPACE` to the prepared experimental workspace. Set `EDT_DATA_DIR` to the extracted source CSV directory. Restore the expected input graphs, metadata, SHACL shapes and runner files according to each notebook's input declarations. Some runners or notebooks expect files in the workspace root. Inspect those declarations before execution; the repository is not a standalone runnable distribution.
+
+Use a separate workspace and output directory for reproduction tests. E10 has been rerun locally with seven archived CSV outputs matching byte-for-byte. Other revised experiments have not yet been retested after the portability changes. See the root README for the tested E10 command.

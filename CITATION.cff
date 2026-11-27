@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its experimental materials, please cite this repository."
+title: "Semantic EDT Evaluation"
+type: software
+authors:
+  - family-names: "Sghiri"
+    given-names: "Amina"
+  - family-names: "Gallab"
+    given-names: "Meryem"
+  - family-names: "Merzouk"
+    given-names: "Safae"
+  - family-names: "Assoul"
+    given-names: "Saliha"
+repository-code: "https://github.com/aminasghiri/semantic-edt-evaluation"
+keywords:
+  - Energy Digital Twin
+  - Semantic interoperability
+  - Knowledge graph
+  - BIM
+  - IFC
+  - Brick
+  - SOSA
+  - RDF
+  - SHACL
+  - SPARQL
+  - Temporal data quality
+  - Reproducibility
