@@ -1,0 +1,13 @@
+{
+  "triples": 635286,
+  "observations": 79386,
+  "devices": 7,
+  "points": 21,
+  "mappings": 3,
+  "mapped_devices": 3,
+  "unmapped_devices": 4,
+  "co2_observations_independent": 26381,
+  "spatial_context_points": 9,
+  "load_seconds": 25.6141,
+  "anomalies": {}
+}

@@ -1,0 +1,20 @@
+{
+  "triples": 635286,
+  "observations": 79386,
+  "points": 21,
+  "devices": 7,
+  "experimental_mappings": 3,
+  "mapped_devices": 3,
+  "unmapped_devices": 4,
+  "missing_result": 0,
+  "missing_unit": 0,
+  "missing_point": 0,
+  "points_missing_device": 0,
+  "unmapped_device_names": [
+    "https://example.org/taltech-edt/OperationalDevice_99ca72a1_36de_4e79_b65d_16cdec7e42fb",
+    "https://example.org/taltech-edt/OperationalDevice_d9a2275e_351a_4095_9e35_7cae87c0112f",
+    "https://example.org/taltech-edt/OperationalDevice_f5c3c0e6_cf08_439f_8d31_fc739c100455",
+    "https://example.org/taltech-edt/OperationalDevice_fa54ef81_7df5_41e7_a5e8_5d97a69dc151"
+  ],
+  "load_seconds": 38.859
+}

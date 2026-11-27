@@ -1,0 +1,21 @@
+{
+  "ifc_file": "DS3_TalTech_V4.ifc",
+  "ifc_sha256": "05919eee0701b955d3d08501c4889c879d9c486e2389a6a1a5cdaad32a5d10ba",
+  "ifc_size_bytes": 38728810,
+  "taltech_archive": "Taltech(1).zip",
+  "taltech_archive_sha256": "e4878a7d5315f1b3cdfbbb9c39a233099f4d169f3c9ad5dfd9402fbb380b183b",
+  "archive_csv_count": 69,
+  "device_count": 7,
+  "selected_series_found": 21,
+  "uuid_ifc_text_matches": 0,
+  "experimental_mappings": 3,
+  "verified_physical_mappings": 0,
+  "ifc_space_207_experimental_globalid": "3WAA5EqJ58HBqF0jqdihAd",
+  "ifc_space_record_found": true,
+  "limits": [
+    "Textual search cannot exclude external mappings or opaque references.",
+    "Operational CSV contains only device_id timestamp meas_type value unit.",
+    "Experimental mapping of 3 devices to the IFC context is not verified physical location.",
+    "No inference about missing as-built mappings beyond inspected public sources."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case": "REAL_3",
+  "graph_path": "/home/amina/Desktop/Semantic layer/taltech_rdf_graph_corrected/taltech_semantic_graph_corrected.ttl",
+  "loaded_triples": 272582,
+  "load_seconds": 16.1187,
+  "peak_process_rss_mib": 371.2,
+  "python": "3.10.12",
+  "rdflib": "7.1.4",
+  "shacl_v2_requested": true,
+  "shacl_conforms": true,
+  "shacl_violation_count": 0,
+  "shacl_seconds": 15.1246,
+  "shacl_error": null,
+  "counts": {
+    "Q1_obs_count": 34057,
+    "Q2_co2_count": 11302,
+    "Q3_obs_point_join": 34057
+  }
+}

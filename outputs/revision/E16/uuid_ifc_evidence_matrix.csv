@@ -1,0 +1,8 @@
+operational_uuid,original_three_device_subset,csv_series_found,csv_series_missing,csv_device_id_consistent_checked,csv_schema,ifc_uuid_full_matches,ifc_uuid_without_hyphens_matches,ifc_uuid_underscores_matches,native_uuid_ifc_match_proven,experimental_spatial_mapping,verified_physical_location
+99ca72a1-36de-4e79-b65d-16cdec7e42fb,False,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,False,False
+c6f4d193-bab8-438a-8706-d2f60e0ef81b,True,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,True,False
+d2948a1d-b2a0-435b-a9f6-abe67df61b70,True,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,True,False
+d9a2275e-351a-4095-9e35-7cae87c0112f,False,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,False,False
+f4a76a84-7b19-4f32-a681-3eabdaeaaabe,True,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,True,False
+f5c3c0e6-cf08-439f-8d31-fc739c100455,False,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,False,False
+fa54ef81-7df5-41e7-a5e8-5d97a69dc151,False,3,,True,device_id;timestamp;meas_type;value;unit,0,0,0,False,False,False

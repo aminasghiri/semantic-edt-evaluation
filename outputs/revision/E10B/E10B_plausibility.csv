@@ -1,0 +1,4 @@
+variable,plausibility_flag,observations
+co2,PLAUSIBLE,26381
+relative_humidity,PLAUSIBLE,26583
+temperature,PLAUSIBLE,26422

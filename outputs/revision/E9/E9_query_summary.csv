@@ -1,0 +1,9 @@
+query,rows,distinct_observations,distinct_devices,distinct_mappings,rows_without_spatial_context,non_false_factual_claim_rows,elapsed_seconds
+CQ1,79386,79386,,,,,13.5144
+CQ2,26381,26381,,,,,11.0146
+CQ3_ORIGINAL_SPATIAL_REQUIRED,34057,34057,3,,0,,8.0904
+CQ3_EXT_OPTIONAL_SPATIAL,79386,79386,7,,45329,,13.8282
+CQ4,79386,79386,,,,,6.1082
+CQ5,6,,3,3,0,0,0.0563
+CQ6_DEVICE_SPATIAL_STATUS,13,,7,,4,,0.0114
+CQ7_POINT_DEVICE,21,,7,,,,0.0164

@@ -1,0 +1,9 @@
+check,passed
+raw_observations_match_E6_79386,True
+exactly_7_devices,True
+exactly_21_series,True
+expected_2880_slots_per_series,True
+series_raw_totals_equal_raw_count,True
+aggregated_slots_account_for_raw_readings,True
+no_missing_after_interior_interpolation,True
+existing_values_unchanged,True

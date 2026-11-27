@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "counts": {
+    "graph_triples": 635286,
+    "sample_triples": 677,
+    "observations": 63,
+    "points": 21,
+    "devices": 7,
+    "mappings": 3,
+    "loading_sampling_sec": 28.53
+  },
+  "all_agree": true,
+  "discordances": [],
+  "comparison_note": "Pandas is explicitly provided all E7 v2/v3 rules and RDF-derived metadata; no native semantic discovery is claimed. Conversion time is separate. Both approaches run on same E8 mutated RDF sample.",
+  "v2": {
+    "shacl_detected": 12,
+    "pandas_detected": 12,
+    "shacl_valid_accepted": 3,
+    "pandas_valid_accepted": 3,
+    "shacl_seconds_median_scenarios": 0.151648,
+    "pandas_conversion_seconds_median_scenarios": 0.006512,
+    "pandas_validation_seconds_median_scenarios": 0.003002
+  },
+  "v3": {
+    "shacl_detected": 16,
+    "pandas_detected": 16,
+    "shacl_valid_accepted": 3,
+    "pandas_valid_accepted": 3,
+    "shacl_seconds_median_scenarios": 1.898293,
+    "pandas_conversion_seconds_median_scenarios": 0.006976,
+    "pandas_validation_seconds_median_scenarios": 0.003506
+  }
+}

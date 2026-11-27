@@ -1,0 +1,10 @@
+case,query,run,seconds,result_count
+REAL_3,Q1_obs_count,1,1.124884,34057
+REAL_3,Q1_obs_count,2,0.353327,34057
+REAL_3,Q1_obs_count,3,0.34589,34057
+REAL_3,Q2_co2_count,1,0.426021,11302
+REAL_3,Q2_co2_count,2,0.423263,11302
+REAL_3,Q2_co2_count,3,0.42687,11302
+REAL_3,Q3_obs_point_join,1,1.447253,34057
+REAL_3,Q3_obs_point_join,2,1.435854,34057
+REAL_3,Q3_obs_point_join,3,1.488286,34057

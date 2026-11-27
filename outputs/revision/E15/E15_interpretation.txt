@@ -1,0 +1,6 @@
+This experiment performs rule-based SCREENING on original measured T/RH/CO2 values.
+The declared thresholds are illustrative and do NOT establish actual equipment faults, health limits, comfort compliance, or ground truth.
+Both RDF and CSV pipelines apply the SAME numerical rules and are expected to match.
+RDF exposes point, property, observation, device and prov:wasDerivedFrom relations in the graph.
+CSV baseline uses explicit data labels, CSV filenames and metadata based on RDF identifiers; it does not prove that RDF is necessary for diagnostic computation.
+All seven devices are retained without asserting physical IFC localization.

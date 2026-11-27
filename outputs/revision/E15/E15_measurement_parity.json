@@ -1,0 +1,15 @@
+{
+  "rdf_rows": 79386,
+  "csv_rows": 79386,
+  "matching_multiplicities": true,
+  "unmatched_rdf_rows": 0,
+  "unmatched_csv_rows": 0,
+  "key_fields": [
+    "uuid",
+    "variable",
+    "UTC_timestamp",
+    "numeric_value_rounded_6_decimals",
+    "unit"
+  ],
+  "caveat": "Multiplicity-preserving matching; identical raw duplicates are matched by count, not by original row identity."
+}

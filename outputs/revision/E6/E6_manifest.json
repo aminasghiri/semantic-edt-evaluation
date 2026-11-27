@@ -1,0 +1,24 @@
+{
+  "reference_graph": "/home/amina/Desktop/Semantic layer/taltech_rdf_graph_corrected/taltech_semantic_graph_corrected.ttl",
+  "reference_triples": 272582,
+  "reference_observations": 34057,
+  "new_devices": [
+    "99ca72a1-36de-4e79-b65d-16cdec7e42fb",
+    "d9a2275e-351a-4095-9e35-7cae87c0112f",
+    "f5c3c0e6-cf08-439f-8d31-fc739c100455",
+    "fa54ef81-7df5-41e7-a5e8-5d97a69dc151"
+  ],
+  "all_devices": [
+    "99ca72a1-36de-4e79-b65d-16cdec7e42fb",
+    "c6f4d193-bab8-438a-8706-d2f60e0ef81b",
+    "d2948a1d-b2a0-435b-a9f6-abe67df61b70",
+    "d9a2275e-351a-4095-9e35-7cae87c0112f",
+    "f4a76a84-7b19-4f32-a681-3eabdaeaaabe",
+    "f5c3c0e6-cf08-439f-8d31-fc739c100455",
+    "fa54ef81-7df5-41e7-a5e8-5d97a69dc151"
+  ],
+  "extended_triples": 635286,
+  "extended_observations": 79386,
+  "data_window_utc": "2025-03-01 inclusive to 2025-03-31 exclusive",
+  "note": "No verified UUID-to-IFC locations inferred for added devices."
+}

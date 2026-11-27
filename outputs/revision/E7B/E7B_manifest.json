@@ -1,0 +1,11 @@
+{
+  "experiment": "SOIC_E7B_7device_semantic_integrity",
+  "source_graph": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "graph_size_bytes": 138854360,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "run_utc": "2026-11-17T22:23:18.436519+00:00",
+  "shacl_v2_result": "Read E7_7devices_v2_status.json separately; this notebook does not rerun SHACL.",
+  "shacl_v3_result": "NOT DETERMINED: previous full validation timed out.",
+  "semantic_check_type": "Full-graph direct RDF rules, separate from SHACL v3"
+}

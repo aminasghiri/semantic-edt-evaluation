@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "graph_source": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "counts": {
+    "full_triples": 635286,
+    "sample_triples": 677,
+    "sample_observations": 63,
+    "sample_points": 21,
+    "sample_devices": 7,
+    "sample_mappings": 3,
+    "full_load_and_sampling_seconds": 25.681
+  },
+  "baseline": {
+    "v2": {
+      "conforms": true,
+      "violations": 0,
+      "duration_sec": 0.916
+    },
+    "v3": {
+      "conforms": true,
+      "violations": 0,
+      "duration_sec": 1.8828
+    }
+  },
+  "faults_total": 16,
+  "valid_controls_total": 3,
+  "v2_faults_detected": 12,
+  "v3_faults_detected": 16,
+  "v3_semantic_faults_detected": 4,
+  "v3_valid_controls_accepted": 3,
+  "combined": [
+    {
+      "profile": "v2",
+      "conforms": false,
+      "violations": 4,
+      "duration_sec": 0.1604,
+      "injected_scenarios": "F1;F8;F10;M2;M3;P1"
+    },
+    {
+      "profile": "v3",
+      "conforms": false,
+      "violations": 7,
+      "duration_sec": 1.8077,
+      "injected_scenarios": "F1;F8;F10;M2;M3;P1"
+    }
+  ],
+  "note": "Controlled fault-injection on 63 selected observations (3 per 21 points); not whole graph SHACL v3 conformance. No physical device-to-IFC mapping inferred."
+}

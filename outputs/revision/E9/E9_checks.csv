@@ -1,0 +1,11 @@
+check,passed
+CQ1_complete,True
+CQ2_complete,True
+CQ3_extended_full_coverage,True
+CQ3_legacy_excludes_unmapped,True
+CQ4_complete,True
+CQ5_three_distinct_experimental_mappings,True
+CQ5_no_factual_location_claim,True
+Seven_devices_and_three_mapped,True
+Twenty_one_points,True
+No_missing_result_time_provenance_or_point,True

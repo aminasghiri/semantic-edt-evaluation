@@ -1,0 +1,3 @@
+# Revised experimental outputs
+
+Archived outputs, not newly executed experiments. E6–E16 and E10B are grouped by experiment. E14_summary.json describes the sample-stage run; E14_full_validation.json records the subsequent full-graph run (635286 triples, conformant, zero violations, 188.79428 s). Original paths in manifests describe the historical execution environment. Raw source data, large RDF graphs, logs, duplicate query/shape files and the E10B row-level flagged dataset are excluded from this package. E15 diagnostic filenames are retained for traceability; results are illustrative screening, not confirmed faults.

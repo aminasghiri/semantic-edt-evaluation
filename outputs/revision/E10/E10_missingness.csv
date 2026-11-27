@@ -1,0 +1,16 @@
+scenario,parameter_percent,replicate,removed_existing_slots,observed_series_slots,missing_series_slots,completeness_pct
+random_aggregated_slot_deletion,0,0,0,60417,63,99.8958333
+random_aggregated_slot_deletion,0,1,0,60417,63,99.8958333
+random_aggregated_slot_deletion,0,2,0,60417,63,99.8958333
+random_aggregated_slot_deletion,1,0,604,59813,667,98.8971561
+random_aggregated_slot_deletion,1,1,604,59813,667,98.8971561
+random_aggregated_slot_deletion,1,2,604,59813,667,98.8971561
+random_aggregated_slot_deletion,5,0,3021,57396,3084,94.9007937
+random_aggregated_slot_deletion,5,1,3021,57396,3084,94.9007937
+random_aggregated_slot_deletion,5,2,3021,57396,3084,94.9007937
+random_aggregated_slot_deletion,10,0,6042,54375,6105,89.905754
+random_aggregated_slot_deletion,10,1,6042,54375,6105,89.905754
+random_aggregated_slot_deletion,10,2,6042,54375,6105,89.905754
+random_aggregated_slot_deletion,20,0,12083,48334,12146,79.917328
+random_aggregated_slot_deletion,20,1,12083,48334,12146,79.917328
+random_aggregated_slot_deletion,20,2,12083,48334,12146,79.917328

@@ -1,0 +1,9 @@
+{
+  "full_triples": 635286,
+  "sample_triples": 677,
+  "sample_observations": 63,
+  "sample_points": 21,
+  "sample_devices": 7,
+  "sample_mappings": 3,
+  "full_load_and_sampling_seconds": 25.681
+}

@@ -1,0 +1,74 @@
+{
+  "experiment": "SOIC_E10_TalTech_7_devices_temporal_quality",
+  "generated_utc": "2026-11-17T23:24:03.870984+00:00",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "pandas": "2.3.0",
+  "numpy": "2.2.6",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "data_origin": "21 original CSV source files, not interpolated results",
+  "window_start_utc_inclusive": "2025-03-01T00:00:00+00:00",
+  "window_end_utc_exclusive": "2025-03-31T00:00:00+00:00",
+  "synchronization": "UTC timestamps floored to 15min; arithmetic mean for multiple raw readings per slot",
+  "grid_slots_per_series": 2880,
+  "devices": 7,
+  "variables": 3,
+  "original_raw_observations": 79386,
+  "aggregated_occupied_series_slots": 60417,
+  "expected_series_slots": 60480,
+  "missing_series_slots_before_interpolation": 63,
+  "additional_readings_in_occupied_slots": 18969,
+  "interpolated_series_slots": 63,
+  "interpolation_method": "interior-only time-linear interpolation, no extrapolation",
+  "seed": 20261117,
+  "jitter_seconds": [
+    0,
+    30,
+    60,
+    120,
+    300
+  ],
+  "missing_percent": [
+    0,
+    1,
+    5,
+    10,
+    20
+  ],
+  "clock_drift_seconds": [
+    0,
+    30,
+    60,
+    120,
+    300,
+    900,
+    1200
+  ],
+  "burst_outage_slots": [
+    4,
+    16,
+    48
+  ],
+  "replications": 3,
+  "perturbation_design": {
+    "jitter": "Independent uniform integer second offsets on raw timestamps; floor to 15min; clip window",
+    "missingness": "Random deletion of aggregated observed slots, not raw readings",
+    "burst": "Common-mode deletion of consecutive 15min slots across all 21 series",
+    "clock_drift": "Common positive offset on all raw timestamps, re-bin to original UTC grid"
+  },
+  "checks": {
+    "raw_observations_match_E6_79386": true,
+    "exactly_7_devices": true,
+    "exactly_21_series": true,
+    "expected_2880_slots_per_series": true,
+    "series_raw_totals_equal_raw_count": true,
+    "aggregated_slots_account_for_raw_readings": true,
+    "no_missing_after_interior_interpolation": true,
+    "existing_values_unchanged": true
+  },
+  "duration_seconds": 2.876,
+  "scientific_limitations": [
+    "Clock drift and jitter are controlled perturbations, not measured sensor clock error",
+    "No native UUID-to-IFC location mapping inferred",
+    "Missing values are interpolated only in derived output, never in raw source"
+  ]
+}

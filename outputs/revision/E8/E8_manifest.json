@@ -1,0 +1,13 @@
+{
+  "utc_run": "2026-11-17T22:57:22.598316+00:00",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "rdflib": "7.1.4",
+  "pyshacl": "0.30.1",
+  "graph_source": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "graph_sha256": "454c60b8bfef15d58428b73fe26fee0abcf0b7df2751083db336a1a003ed84e6",
+  "v2_sha256": "4121d5b5077e7910a94d456f2bfbcf7c25e991305f0e07e2b7d5b5665e6f9a53",
+  "v3_sha256": "42fcd58e7035bd177600a34658b3cb13b1d08072badc7d3a239e17c7f2dd3124",
+  "sample_strategy": "first 3 observation URIs per each of 21 Brick points",
+  "experimental_mapping_policy": "3 experimental mappings retained; 4 newly added devices have no spatial mappings"
+}

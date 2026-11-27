@@ -1,0 +1,4 @@
+case,graph_path,loaded_triples,load_seconds,peak_process_rss_mib,python,rdflib,shacl_v2_requested,shacl_conforms,shacl_violation_count,shacl_seconds,shacl_error,Q1_obs_count,Q2_co2_count,Q3_obs_point_join
+REAL_3,/home/amina/Desktop/Semantic layer/taltech_rdf_graph_corrected/taltech_semantic_graph_corrected.ttl,272582,16.1187,371.2,3.10.12,7.1.4,True,True,0.0,15.1246,,34057,11302,34057
+REAL_7,/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt,635286,24.7686,925.35,3.10.12,7.1.4,True,True,0.0,36.4115,,79386,26381,79386
+SYNTH_1M,/home/amina/Desktop/Semantic layer/SOIC_E13_results/SYNTH_1M_observations_replicated.nt,999998,38.3441,1351.05,3.10.12,7.1.4,False,,,,,124975,41681,124975

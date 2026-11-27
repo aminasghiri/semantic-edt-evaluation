@@ -1,0 +1,6 @@
+PREFIX ex: <https://example.org/taltech-edt/>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?point ?device ?prop WHERE {
+ ?point ex:representsMeasurementFrom ?device ; ex:observedProperty ?prop .
+}

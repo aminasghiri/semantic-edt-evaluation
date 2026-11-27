@@ -1,0 +1,19 @@
+{
+  "case": "SYNTH_1M",
+  "graph_path": "/home/amina/Desktop/Semantic layer/SOIC_E13_results/SYNTH_1M_observations_replicated.nt",
+  "loaded_triples": 999998,
+  "load_seconds": 38.3441,
+  "peak_process_rss_mib": 1351.05,
+  "python": "3.10.12",
+  "rdflib": "7.1.4",
+  "shacl_v2_requested": false,
+  "shacl_conforms": null,
+  "shacl_violation_count": null,
+  "shacl_seconds": null,
+  "shacl_error": null,
+  "counts": {
+    "Q1_obs_count": 124975,
+    "Q2_co2_count": 41681,
+    "Q3_obs_point_join": 124975
+  }
+}
