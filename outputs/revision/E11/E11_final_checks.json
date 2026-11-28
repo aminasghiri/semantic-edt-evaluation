@@ -1,0 +1,8 @@
+{
+  "parity_all_six_tasks": true,
+  "rdf_load_seconds": 24.61344,
+  "csv_load_seconds": 0.6342,
+  "rdf_process_peak_rss_mb": 946.488,
+  "csv_process_peak_rss_mb": 98.371,
+  "note": "No SHACL-vs-Pandas validation time measured in this phase. CSV provenance is filename-based, not PROV-O equivalent."
+}

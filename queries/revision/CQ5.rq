@@ -1,0 +1,10 @@
+PREFIX ex: <https://example.org/taltech-edt/>
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?mapping ?device ?spatialContext ?factualClaim ?mappingOrigin ?provenance WHERE {
+?mapping a ex:SemanticEnrichmentMapping ; ex:mapsOperationalDevice ?device ;
+ex:providesSpatialContext ?spatialContext ; ex:factualSensorLocationClaim ?factualClaim ;
+ex:mappingOrigin ?mappingOrigin ; prov:wasDerivedFrom ?provenance .
+} ORDER BY ?mapping ?provenance

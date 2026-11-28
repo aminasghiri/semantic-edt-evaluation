@@ -1,0 +1,8 @@
+scenario,offset_seconds,raw_rows_outside_window,observed_series_slots,missing_series_slots,completeness_pct,baseline_slots_matched,baseline_slot_values_unchanged,baseline_slot_values_changed
+clock_offset_all_timestamps,0,0,60417,63,99.8958333,60417,60417,0
+clock_offset_all_timestamps,30,0,60417,63,99.8958333,60417,60417,0
+clock_offset_all_timestamps,60,0,60417,63,99.8958333,60417,60417,0
+clock_offset_all_timestamps,120,0,60417,63,99.8958333,60417,60417,0
+clock_offset_all_timestamps,300,0,60417,63,99.8958333,60417,60417,0
+clock_offset_all_timestamps,900,21,60396,84,99.8611111,60333,36899,23434
+clock_offset_all_timestamps,1200,21,60396,84,99.8611111,60333,36899,23434

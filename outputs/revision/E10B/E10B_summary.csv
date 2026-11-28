@@ -1,0 +1,5 @@
+variable,observations,iqr_flagged,plausibility_flagged,iqr_flagged_percent
+co2,26381,2766,0,10.484818619460976
+relative_humidity,26583,354,0,1.331678140164767
+temperature,26422,765,0,2.895314510635077
+TOTAL,79386,3885,0,4.893809991686192

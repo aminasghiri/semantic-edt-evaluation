@@ -1,0 +1,5 @@
+job,status,return_code,elapsed_seconds
+BENCH_REAL_3,ok,0,39.729
+BENCH_REAL_7,ok,0,80.792
+BUILD_SYNTH_1M,ok,0,1.965
+BENCH_SYNTH_1M,ok,0,67.367

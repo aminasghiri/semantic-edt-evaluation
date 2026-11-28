@@ -1,0 +1,7 @@
+task,identical_result,rdf_median_seconds,csv_median_seconds,rdf_over_csv_time_ratio,result
+Q1_all,True,0.814421,1e-06,814421.0,79386
+Q2_CO2,True,7.791081,0.003256,2392.838,26381
+Q3_by_device,True,4.864559,0.005063,960.806,"{""99ca72a1-36de-4e79-b65d-16cdec7e42fb"": 11329, ""c6f4d193-bab8-438a-8706-d2f60e0ef81b"": 11371, ""d2948a1d-b2a0-435b-a9f6-abe67df61b70"": 11325, ""d9a2275e-351a-4095-9e35-7cae87c0112f"": 11343, ""f4a76a84-7b19-4f32-a681-3eabdaeaaabe"": 11361, ""f5c3c0e6-cf08-439f-8d31-fc739c100455"": 11328, ""fa54ef81-7df5-41e7-a5e8-5d97a69dc151"": 11329}"
+Q4_optional_spatial,True,9.844767,0.031044,317.123,"{""99ca72a1-36de-4e79-b65d-16cdec7e42fb"": 11329, ""c6f4d193-bab8-438a-8706-d2f60e0ef81b"": 11371, ""d2948a1d-b2a0-435b-a9f6-abe67df61b70"": 11325, ""d9a2275e-351a-4095-9e35-7cae87c0112f"": 11343, ""f4a76a84-7b19-4f32-a681-3eabdaeaaabe"": 11361, ""f5c3c0e6-cf08-439f-8d31-fc739c100455"": 11328, ""fa54ef81-7df5-41e7-a5e8-5d97a69dc151"": 11329}"
+Q5_provenance,True,2.320679,0.002823,822.061,79386
+Q6_obs_point,True,2.173292,0.028612,75.957,79386

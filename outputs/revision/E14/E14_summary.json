@@ -1,0 +1,24 @@
+{
+  "baseline": [
+    {
+      "profile": "original",
+      "conforms": true,
+      "violations": 0,
+      "seconds": 2.68615
+    },
+    {
+      "profile": "optimized",
+      "conforms": true,
+      "violations": 0,
+      "seconds": 0.50946
+    }
+  ],
+  "parity_all_20_scenarios": true,
+  "optimized_detected_faults": 16,
+  "total_fault_scenarios": 16,
+  "optimized_accepted_valid_controls": 3,
+  "total_valid_controls": 3,
+  "sample_triples": 677,
+  "graph_triples": 635286,
+  "optimized_full_graph_validation_executed": false
+}

@@ -1,0 +1,37 @@
+{
+  "source_file": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "source_bytes": 138854360,
+  "source_sha256": "454c60b8bfef15d58428b73fe26fee0abcf0b7df2751083db336a1a003ed84e6",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "rdflib": "7.1.4",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "query_design": "original CQ1\u2013CQ5 with CQ3 historical; CQ3_EXT optional spatial; CQ6/CQ7 supplementary",
+  "result_export": "First 100 rows of each query + full result counts and distinct IDs",
+  "no_spatial_inference": true,
+  "counts": {
+    "triples": 635286,
+    "observations": 79386,
+    "devices": 7,
+    "points": 21,
+    "mappings": 3,
+    "mapped_devices": 3,
+    "unmapped_devices": 4,
+    "co2_observations_independent": 26381,
+    "spatial_context_points": 9,
+    "load_seconds": 25.6141,
+    "anomalies": {}
+  },
+  "checks": {
+    "CQ1_complete": true,
+    "CQ2_complete": true,
+    "CQ3_extended_full_coverage": true,
+    "CQ3_legacy_excludes_unmapped": true,
+    "CQ4_complete": true,
+    "CQ5_three_distinct_experimental_mappings": true,
+    "CQ5_no_factual_location_claim": true,
+    "Seven_devices_and_three_mapped": true,
+    "Twenty_one_points": true,
+    "No_missing_result_time_provenance_or_point": true
+  },
+  "note": "Timing reflects one full execution per query, not a benchmark distribution."
+}

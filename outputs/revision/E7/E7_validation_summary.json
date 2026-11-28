@@ -1,0 +1,24 @@
+{
+  "v2": {
+    "label": "E7_7devices_v2",
+    "status": "completed",
+    "graph": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+    "shapes": "/home/amina/Desktop/Semantic layer/SOIC_E7_VALIDATION_7_DISPOSITIFS_COMPLET/SOIC_E7_7devices_SHACL_v2.ttl",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "triples": 635286,
+    "observations": 79386,
+    "devices": 7,
+    "points": 21,
+    "shapes_triples": 156,
+    "conforms": true,
+    "validation_seconds": 54.211,
+    "violations": 0,
+    "elapsed_seconds": 90.482,
+    "peak_rss_kb_linux": 956940
+  },
+  "v3": {
+    "status": "timeout",
+    "timeout_seconds": 1800
+  }
+}

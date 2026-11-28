@@ -1,0 +1,8 @@
+PREFIX ex: <https://example.org/taltech-edt/>
+PREFIX brick: <https://brickschema.org/schema/Brick#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?obs ?sourceUUID ?time ?value ?unit ?semanticPoint ?property WHERE {
+?obs a sosa:Observation ; ex:sourceOperationalUUID ?sourceUUID ; sosa:resultTime ?time ;
+sosa:hasSimpleResult ?value ; ex:sourceUnit ?unit ; ex:observedBySemanticPoint ?semanticPoint ; sosa:observedProperty ?property . }

@@ -1,0 +1,16 @@
+scenario,parameter_seconds,replicate,raw_rows_outside_window,observed_series_slots,completeness_pct,missing_series_slots,within_slot_additional_readings
+uniform_timestamp_jitter,0,0,0,60417,99.8958333,63,18969
+uniform_timestamp_jitter,0,1,0,60417,99.8958333,63,18969
+uniform_timestamp_jitter,0,2,0,60417,99.8958333,63,18969
+uniform_timestamp_jitter,30,0,3,55033,90.9937169,5447,24350
+uniform_timestamp_jitter,30,1,7,55051,91.0234788,5429,24328
+uniform_timestamp_jitter,30,2,7,54993,90.9275794,5487,24386
+uniform_timestamp_jitter,60,0,16,50927,84.2046958,9553,28443
+uniform_timestamp_jitter,60,1,15,50871,84.1121032,9609,28500
+uniform_timestamp_jitter,60,2,15,50912,84.1798942,9568,28459
+uniform_timestamp_jitter,120,0,17,49732,82.228836,10748,29637
+uniform_timestamp_jitter,120,1,12,49661,82.1114418,10819,29713
+uniform_timestamp_jitter,120,2,16,49760,82.2751323,10720,29610
+uniform_timestamp_jitter,300,0,19,49349,81.5955688,11131,30018
+uniform_timestamp_jitter,300,1,20,49509,81.860119,10971,29857
+uniform_timestamp_jitter,300,2,20,49406,81.6898148,11074,29960

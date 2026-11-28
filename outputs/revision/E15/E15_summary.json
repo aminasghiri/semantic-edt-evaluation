@@ -1,0 +1,172 @@
+{
+  "run_completed": true,
+  "thresholds": {
+    "TEMPERATURESENSOR": {
+      "low": 18.0,
+      "high": 28.0,
+      "threshold_unit": "as_recorded"
+    },
+    "HUMIDITYSENSOR": {
+      "low": 30.0,
+      "high": 70.0,
+      "threshold_unit": "as_recorded"
+    },
+    "CO2SENSOR": {
+      "low": null,
+      "high": 1000.0,
+      "threshold_unit": "as_recorded"
+    }
+  },
+  "input_graph": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "input_graph_sha256": "454c60b8bfef15d58428b73fe26fee0abcf0b7df2751083db336a1a003ed84e6",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "rdflib": "7.1.4",
+  "pandas": "2.3.0",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "scope": "Screening only; not AFDD ground truth; no comfort or safety normative claim.",
+  "mapping_note": "Three experimental spatial mappings are not factual physical localisation; four devices without mapping remain included.",
+  "csv_sources": [
+    {
+      "file": "99ca72a1-36de-4e79-b65d-16cdec7e42fb_TEMPERATURESENSOR.csv",
+      "sha256": "50e70c8677e7b8c6513efd09c3192b0a575b3fd96f09cdae90597510b395deb1"
+    },
+    {
+      "file": "99ca72a1-36de-4e79-b65d-16cdec7e42fb_HUMIDITYSENSOR.csv",
+      "sha256": "bfb4b5701e12b7a384da7e92ffd0b36d4e418ff596a73ca60ea45f33c5b9e19d"
+    },
+    {
+      "file": "99ca72a1-36de-4e79-b65d-16cdec7e42fb_CO2SENSOR.csv",
+      "sha256": "9f29755d8c12f1fcabd6c7db8f6c761abc1ef26af82cc5a612b5cb714f609c5d"
+    },
+    {
+      "file": "c6f4d193-bab8-438a-8706-d2f60e0ef81b_TEMPERATURESENSOR.csv",
+      "sha256": "04c3e53a7c958bdfcd2be0ee36b2345ad6b6f438591dd0f61a199ebe46361d5d"
+    },
+    {
+      "file": "c6f4d193-bab8-438a-8706-d2f60e0ef81b_HUMIDITYSENSOR.csv",
+      "sha256": "e82c83a28846e1b171200873015c4bf99481c5a2974500e22ca759cce48a02f7"
+    },
+    {
+      "file": "c6f4d193-bab8-438a-8706-d2f60e0ef81b_CO2SENSOR.csv",
+      "sha256": "87450ab8efb98c2d1f5fbb4ccfa320820d2a9f96b65e896ad36a2610992584db"
+    },
+    {
+      "file": "d2948a1d-b2a0-435b-a9f6-abe67df61b70_TEMPERATURESENSOR.csv",
+      "sha256": "99ea27d1d75543fe29c388e3d3484b7193bb07617cfc5aed34aab01492a065d5"
+    },
+    {
+      "file": "d2948a1d-b2a0-435b-a9f6-abe67df61b70_HUMIDITYSENSOR.csv",
+      "sha256": "39b1cc1c306b375b3d9a9d2ef4055b0ea0dae9f939537ba5b3e5024ff4dc3ce8"
+    },
+    {
+      "file": "d2948a1d-b2a0-435b-a9f6-abe67df61b70_CO2SENSOR.csv",
+      "sha256": "804dbbc8efda1a0372c38828af84cfed3b61414aab77d4cad9cd279f5326602a"
+    },
+    {
+      "file": "d9a2275e-351a-4095-9e35-7cae87c0112f_TEMPERATURESENSOR.csv",
+      "sha256": "921b423e1f51ff33f5370689bcefcaca213a62c0af7a1f5bb0f2591b0eeae542"
+    },
+    {
+      "file": "d9a2275e-351a-4095-9e35-7cae87c0112f_HUMIDITYSENSOR.csv",
+      "sha256": "37b9a542645913b9a4c94218705b7c72132cd2a4968275cf7d40f4f1c32de957"
+    },
+    {
+      "file": "d9a2275e-351a-4095-9e35-7cae87c0112f_CO2SENSOR.csv",
+      "sha256": "fea5250202c338629c18f1b63b97303d6c5ffc8644ab208073e9a9239b2a46a5"
+    },
+    {
+      "file": "f4a76a84-7b19-4f32-a681-3eabdaeaaabe_TEMPERATURESENSOR.csv",
+      "sha256": "301f897348c9bc241c5cc229b5b763bde6be2052d239d310520021bdd2e0e2c5"
+    },
+    {
+      "file": "f4a76a84-7b19-4f32-a681-3eabdaeaaabe_HUMIDITYSENSOR.csv",
+      "sha256": "12615620499eaf4bb4efc50957e53e5c0b97af2fdc706d1ccd353ba8c85dc05f"
+    },
+    {
+      "file": "f4a76a84-7b19-4f32-a681-3eabdaeaaabe_CO2SENSOR.csv",
+      "sha256": "f4269ae70517eae937dc510c17ff77904e18529b8a20a8e55dad62bf0a0f7aa2"
+    },
+    {
+      "file": "f5c3c0e6-cf08-439f-8d31-fc739c100455_TEMPERATURESENSOR.csv",
+      "sha256": "e96af53c5749df68ce2cc73efa2c2f6ab7d1f7d92c5a4691d8d140f8105db6a2"
+    },
+    {
+      "file": "f5c3c0e6-cf08-439f-8d31-fc739c100455_HUMIDITYSENSOR.csv",
+      "sha256": "efac46c5436698ffea24f23a8da45db9fdfed5bdd6e1f148947f0e5d7b94ef0e"
+    },
+    {
+      "file": "f5c3c0e6-cf08-439f-8d31-fc739c100455_CO2SENSOR.csv",
+      "sha256": "d20e66fd206fdebddfb876bdfafcad6610d021dcc360030dfb01a94580481be0"
+    },
+    {
+      "file": "fa54ef81-7df5-41e7-a5e8-5d97a69dc151_TEMPERATURESENSOR.csv",
+      "sha256": "4742588acd9b0a4ecefe0dd55c1fa4fc43139f0c21ed37b55afe70e71c8ca10c"
+    },
+    {
+      "file": "fa54ef81-7df5-41e7-a5e8-5d97a69dc151_HUMIDITYSENSOR.csv",
+      "sha256": "1efad027bae79ab7de5a2e6134882975a56a2dcbb2b9730e8dadbf2d63d5fb9c"
+    },
+    {
+      "file": "fa54ef81-7df5-41e7-a5e8-5d97a69dc151_CO2SENSOR.csv",
+      "sha256": "4fa19d56275479602314975dbc2daaf7ee9d4d9727be0c2c56fac3b4c2565cfa"
+    }
+  ],
+  "csv_read_seconds": 1.18073,
+  "rdf_load_seconds": 26.05803,
+  "rdf_observation_traversal_seconds": 38.89198626000143,
+  "measurement_parity": {
+    "rdf_rows": 79386,
+    "csv_rows": 79386,
+    "matching_multiplicities": true,
+    "unmatched_rdf_rows": 0,
+    "unmatched_csv_rows": 0,
+    "key_fields": [
+      "uuid",
+      "variable",
+      "UTC_timestamp",
+      "numeric_value_rounded_6_decimals",
+      "unit"
+    ],
+    "caveat": "Multiplicity-preserving matching; identical raw duplicates are matched by count, not by original row identity."
+  },
+  "diagnostic_parity": {
+    "status_counts": {
+      "ABOVE_EXPERIMENTAL_THRESHOLD": 48,
+      "BELOW_EXPERIMENTAL_THRESHOLD": 16296,
+      "WITHIN_EXPERIMENTAL_RANGE": 63042
+    },
+    "flag_count": 16344,
+    "flag_percentage": 20.58801,
+    "same_diagnostic_decision_for_all_observations": true,
+    "no_ground_truth_fault_labels": true,
+    "thresholds_are_illustrative": true,
+    "rdf_provenance_links_in_extracted_rows": 79386,
+    "rdf_point_links_in_extracted_rows": 79386,
+    "tabular_context_sources": "Original CSV file names; point metadata copied from E6 identifiers, not independently established physical mappings."
+  },
+  "rdf_classification_timing": {
+    "repetitions": 5,
+    "classification_median_seconds": 0.029158,
+    "classification_seconds": [
+      0.032676,
+      0.02985,
+      0.029158,
+      0.028309,
+      0.028516
+    ],
+    "note": "In-memory classification only; loading/parsing/query times measured separately. Not a same-engine benchmark."
+  },
+  "csv_classification_timing": {
+    "repetitions": 5,
+    "classification_median_seconds": 0.0216,
+    "classification_seconds": [
+      0.021449,
+      0.021426,
+      0.021845,
+      0.021994,
+      0.0216
+    ],
+    "note": "In-memory classification only; loading/parsing/query times measured separately. Not a same-engine benchmark."
+  },
+  "graph_triples": 635286
+}

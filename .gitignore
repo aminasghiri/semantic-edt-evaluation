@@ -1,6 +1,34 @@
+# Original TalTech source data
 notebooks/taltech_selected_data/
 notebooks/Taltech.zip
 notebooks/DS3_TalTech_V4.ifc
 Taltech.zip
 DS3_TalTech_V4.ifc
+taltech_extracted/
+
+# Jupyter temporary files
 .ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+venv/
+venv-taltech-test/
+
+# Local reproduction workspaces
+EDT_reproduction/
+EDT_reproduction_tests/
+
+# Local configuration
+.env
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+*~

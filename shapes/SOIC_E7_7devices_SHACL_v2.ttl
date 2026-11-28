@@ -1,0 +1,139 @@
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix ex: <https://example.org/taltech-edt/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CO2PointShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ],
+        [ sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:experimentalSpatialContext ] ;
+    sh:targetClass brick:CO2_Sensor .
+
+ex:ExperimentalSpatialContextShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:path ex:referencesIfcSpace ],
+        [ sh:hasValue false ;
+            sh:path ex:factualSensorLocationClaim ],
+        [ sh:minCount 1 ;
+            sh:path ex:referencesRoom ] ;
+    sh:targetClass ex:ExperimentalSpatialContext .
+
+ex:HumidityPointShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ],
+        [ sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:experimentalSpatialContext ] ;
+    sh:targetClass brick:Relative_Humidity_Sensor .
+
+ex:MappedDeviceSpatialIntegrityShape a sh:NodeShape ;
+    sh:sparql [ sh:message "A device with an enrichment mapping must retain an experimental spatial context." ;
+            sh:select """PREFIX ex: <https://example.org/taltech-edt/>
+ SELECT $this WHERE { $this ex:hasSemanticEnrichmentMapping ?mapping . FILTER NOT EXISTS { $this ex:experimentalSpatialContext ?context } }""" ] ;
+    sh:targetClass ex:OperationalMonitoringDevice .
+
+ex:MappedPointSpatialIntegrityShape a sh:NodeShape ;
+    sh:sparql [ sh:message "A point linked to a device with an experimental spatial context must carry the same context." ;
+            sh:select """PREFIX ex: <https://example.org/taltech-edt/>
+ SELECT $this WHERE { $this ex:representsMeasurementFrom ?device . ?device ex:experimentalSpatialContext ?expected .
+ FILTER NOT EXISTS { $this ex:experimentalSpatialContext ?expected } }""" ] ;
+    sh:targetSubjectsOf ex:representsMeasurementFrom .
+
+ex:ObservationShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:datatype xsd:double ;
+            sh:maxCount 1 ;
+            sh:message "Each SOSA observation must have exactly one numerical result." ;
+            sh:minCount 1 ;
+            sh:path sosa:hasSimpleResult ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:sourceOperationalUUID ],
+        [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:message "Each SOSA observation must have exactly one valid resultTime." ;
+            sh:minCount 1 ;
+            sh:path sosa:resultTime ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:observedBySemanticPoint ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path sosa:observedProperty ] ;
+    sh:targetClass sosa:Observation .
+
+ex:ObservationSourceUnitIntegrityShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "Each SOSA observation must retain exactly one source unit." ;
+            sh:minCount 1 ;
+            sh:path ex:sourceUnit ] ;
+    sh:targetClass sosa:Observation .
+
+ex:OperationalDeviceShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:operationalUUID ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:hasSemanticEnrichmentMapping ] ;
+    sh:targetClass ex:OperationalMonitoringDevice .
+
+ex:SemanticEnrichmentMappingShape a sh:NodeShape ;
+    sh:property [ sh:message "Each semantic enrichment mapping must retain provenance from both operational and IFC sources." ;
+            sh:minCount 2 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:mapsOperationalDevice ],
+        [ sh:hasValue false ;
+            sh:maxCount 1 ;
+            sh:message "Experimental mappings must explicitly state factualSensorLocationClaim=false." ;
+            sh:minCount 1 ;
+            sh:path ex:factualSensorLocationClaim ],
+        [ sh:minCount 1 ;
+            sh:path ex:mappingOrigin ],
+        [ sh:minCount 1 ;
+            sh:path ex:providesSpatialContext ] ;
+    sh:targetClass ex:SemanticEnrichmentMapping .
+
+ex:SemanticPointTypeIntegrityShape a sh:NodeShape ;
+    sh:property [ sh:in ( brick:Temperature_Sensor brick:Relative_Humidity_Sensor brick:CO2_Sensor ) ;
+            sh:maxCount 1 ;
+            sh:message "A linked semantic point must retain exactly one supported Brick sensor type." ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetSubjectsOf ex:representsMeasurementFrom .
+
+ex:TemperaturePointShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:path ex:observedProperty ],
+        [ sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path ex:experimentalSpatialContext ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path ex:representsMeasurementFrom ] ;
+    sh:targetClass brick:Temperature_Sensor .
+

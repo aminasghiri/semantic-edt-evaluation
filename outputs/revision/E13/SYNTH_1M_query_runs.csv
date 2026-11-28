@@ -1,0 +1,10 @@
+case,query,run,seconds,result_count
+SYNTH_1M,Q1_obs_count,1,2.07644,124975
+SYNTH_1M,Q1_obs_count,2,1.25292,124975
+SYNTH_1M,Q1_obs_count,3,1.275865,124975
+SYNTH_1M,Q2_co2_count,1,1.664584,41681
+SYNTH_1M,Q2_co2_count,2,1.658855,41681
+SYNTH_1M,Q2_co2_count,3,1.671265,41681
+SYNTH_1M,Q3_obs_point_join,1,5.067706,124975
+SYNTH_1M,Q3_obs_point_join,2,5.137878,124975
+SYNTH_1M,Q3_obs_point_join,3,5.18867,124975

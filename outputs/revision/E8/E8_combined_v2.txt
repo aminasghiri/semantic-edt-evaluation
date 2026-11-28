@@ -1,0 +1,27 @@
+Validation Report
+Conforms: False
+Results (4):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:in ( brick:Temperature_Sensor brick:Relative_Humidity_Sensor brick:CO2_Sensor ) ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("A linked semantic point must retain exactly one supported Brick sensor type.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path rdf:type ]
+	Focus Node: <https://example.org/taltech-edt/Point_99ca72a1_36de_4e79_b65d_16cdec7e42fb_CO2SENSOR>
+	Result Path: rdf:type
+	Message: A linked semantic point must retain exactly one supported Brick sensor type.
+Constraint Violation in HasValueConstraintComponent (http://www.w3.org/ns/shacl#HasValueConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:hasValue Literal("false" = False, datatype=xsd:boolean) ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("Experimental mappings must explicitly state factualSensorLocationClaim=false.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path ex:factualSensorLocationClaim ]
+	Focus Node: <https://example.org/taltech-edt/SemanticEnrichmentMapping_c6f4d193_bab8_438a_8706_d2f60e0ef81b>
+	Result Path: ex:factualSensorLocationClaim
+	Message: Experimental mappings must explicitly state factualSensorLocationClaim=false.
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype xsd:dateTime ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("Each SOSA observation must have exactly one valid resultTime.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path sosa:resultTime ]
+	Focus Node: <https://example.org/taltech-edt/Observation_99ca72a1_36de_4e79_b65d_16cdec7e42fb_TEMPERATURESENSOR_20250301T000020_1>
+	Result Path: sosa:resultTime
+	Message: Each SOSA observation must have exactly one valid resultTime.
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("Each SOSA observation must retain exactly one source unit.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path ex:sourceUnit ]
+	Focus Node: <https://example.org/taltech-edt/Observation_99ca72a1_36de_4e79_b65d_16cdec7e42fb_HUMIDITYSENSOR_20250301T000020_1>
+	Result Path: ex:sourceUnit
+	Message: Each SOSA observation must retain exactly one source unit.

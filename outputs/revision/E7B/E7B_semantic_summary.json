@@ -1,0 +1,13 @@
+{
+  "observations_checked": 79386,
+  "points_checked": 21,
+  "elapsed_semantic_checks_seconds": 2.503,
+  "total_violations": 0,
+  "violations_by_rule": {
+    "M1": 0,
+    "M2": 0,
+    "M3": 0,
+    "M4": 0
+  },
+  "check_type": "exhaustive RDF integrity checks \u2014 NOT SHACL v3 conformance"
+}

@@ -1,0 +1,52 @@
+{
+  "experiment": "SOIC E13",
+  "root": "/home/amina/Desktop/Semantic layer",
+  "date_utc": "2026-11-18T13:08:35.641343+00:00",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "parameters": {
+    "repeats": 3,
+    "timeout_seconds": 600,
+    "build_synth_1m": true,
+    "build_synth_2m": false,
+    "shacl_real": true,
+    "shacl_synthetic": false
+  },
+  "source_graphs": {
+    "REAL_3": "/home/amina/Desktop/Semantic layer/taltech_rdf_graph_corrected/taltech_semantic_graph_corrected.ttl",
+    "REAL_7": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt"
+  },
+  "jobs": [
+    {
+      "job": "BENCH_REAL_3",
+      "status": "ok",
+      "return_code": 0,
+      "elapsed_seconds": 39.729
+    },
+    {
+      "job": "BENCH_REAL_7",
+      "status": "ok",
+      "return_code": 0,
+      "elapsed_seconds": 80.792
+    },
+    {
+      "job": "BUILD_SYNTH_1M",
+      "status": "ok",
+      "return_code": 0,
+      "elapsed_seconds": 1.965
+    },
+    {
+      "job": "BENCH_SYNTH_1M",
+      "status": "ok",
+      "return_code": 0,
+      "elapsed_seconds": 67.367
+    }
+  ],
+  "limitations": [
+    "3 vs 7 real devices changes both device count and observation count",
+    "Synthetic variants replicate measurement values/timestamps; no additional real device diversity",
+    "Peak RSS includes graph loading and benchmark inside subprocess",
+    "Single-process pySHACL v2 only; v3 full graph previously timed out",
+    "SPARQL measurements are sequential within one process; repeated 3 times"
+  ]
+}

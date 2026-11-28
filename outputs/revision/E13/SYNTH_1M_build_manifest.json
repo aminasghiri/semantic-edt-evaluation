@@ -1,0 +1,13 @@
+{
+  "kind": "synthetic_observation_replication",
+  "source": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "target": "/home/amina/Desktop/Semantic layer/SOIC_E13_results/SYNTH_1M_observations_replicated.nt",
+  "requested_triples": 1000000,
+  "source_triples_as_nt_lines": 635286,
+  "synthetic_triples_added": 364712,
+  "actual_triples": 999998,
+  "replicated_observation_subjects": 45589,
+  "source_observation_subjects": 79386,
+  "seconds": 1.919,
+  "WARNING": "Repeated observations retain values and timestamps; synthetic volume only, no new real measurements."
+}

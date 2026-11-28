@@ -1,0 +1,8 @@
+device_uri,uuid,points,observations,experimental_spatial_mapping
+https://example.org/taltech-edt/OperationalDevice_99ca72a1_36de_4e79_b65d_16cdec7e42fb,99ca72a1-36de-4e79-b65d-16cdec7e42fb,3,11329,False
+https://example.org/taltech-edt/OperationalDevice_c6f4d193_bab8_438a_8706_d2f60e0ef81b,c6f4d193-bab8-438a-8706-d2f60e0ef81b,3,11371,True
+https://example.org/taltech-edt/OperationalDevice_d2948a1d_b2a0_435b_a9f6_abe67df61b70,d2948a1d-b2a0-435b-a9f6-abe67df61b70,3,11325,True
+https://example.org/taltech-edt/OperationalDevice_d9a2275e_351a_4095_9e35_7cae87c0112f,d9a2275e-351a-4095-9e35-7cae87c0112f,3,11343,False
+https://example.org/taltech-edt/OperationalDevice_f4a76a84_7b19_4f32_a681_3eabdaeaaabe,f4a76a84-7b19-4f32-a681-3eabdaeaaabe,3,11361,True
+https://example.org/taltech-edt/OperationalDevice_f5c3c0e6_cf08_439f_8d31_fc739c100455,f5c3c0e6-cf08-439f-8d31-fc739c100455,3,11328,False
+https://example.org/taltech-edt/OperationalDevice_fa54ef81_7df5_41e7_a5e8_5d97a69dc151,fa54ef81-7df5-41e7-a5e8-5d97a69dc151,3,11329,False

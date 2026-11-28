@@ -1,0 +1,19 @@
+{
+  "case": "REAL_7",
+  "graph_path": "/home/amina/Desktop/Semantic layer/SOIC_E6_7devices_results/taltech_7device_extended.nt",
+  "loaded_triples": 635286,
+  "load_seconds": 24.7686,
+  "peak_process_rss_mib": 925.35,
+  "python": "3.10.12",
+  "rdflib": "7.1.4",
+  "shacl_v2_requested": true,
+  "shacl_conforms": true,
+  "shacl_violation_count": 0,
+  "shacl_seconds": 36.4115,
+  "shacl_error": null,
+  "counts": {
+    "Q1_obs_count": 79386,
+    "Q2_co2_count": 26381,
+    "Q3_obs_point_join": 79386
+  }
+}

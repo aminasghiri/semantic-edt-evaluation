@@ -1,0 +1,38 @@
+{
+  "backend": "csv",
+  "triples": null,
+  "observations": 79386,
+  "load_seconds": 0.6342,
+  "max_rss_mb_process": 98.371,
+  "rss_mb_end": 91.188,
+  "repetitions": 3,
+  "results": {
+    "Q1_all": 79386,
+    "Q2_CO2": 26381,
+    "Q3_by_device": {
+      "99ca72a1-36de-4e79-b65d-16cdec7e42fb": 11329,
+      "c6f4d193-bab8-438a-8706-d2f60e0ef81b": 11371,
+      "d2948a1d-b2a0-435b-a9f6-abe67df61b70": 11325,
+      "d9a2275e-351a-4095-9e35-7cae87c0112f": 11343,
+      "f4a76a84-7b19-4f32-a681-3eabdaeaaabe": 11361,
+      "f5c3c0e6-cf08-439f-8d31-fc739c100455": 11328,
+      "fa54ef81-7df5-41e7-a5e8-5d97a69dc151": 11329
+    },
+    "Q4_optional_spatial": {
+      "99ca72a1-36de-4e79-b65d-16cdec7e42fb": 11329,
+      "c6f4d193-bab8-438a-8706-d2f60e0ef81b": 11371,
+      "d2948a1d-b2a0-435b-a9f6-abe67df61b70": 11325,
+      "d9a2275e-351a-4095-9e35-7cae87c0112f": 11343,
+      "f4a76a84-7b19-4f32-a681-3eabdaeaaabe": 11361,
+      "f5c3c0e6-cf08-439f-8d31-fc739c100455": 11328,
+      "fa54ef81-7df5-41e7-a5e8-5d97a69dc151": 11329
+    },
+    "Q5_provenance": 79386,
+    "Q6_obs_point": 79386
+  },
+  "rdflib": "7.1.4",
+  "pandas": "2.3.0",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "comparison_notes": "Pandas on raw TalTech CSV and RDF-exported 21-row metadata; CSV does not natively contain Brick, IFC or PROV-O semantics."
+}
