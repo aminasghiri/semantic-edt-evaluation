@@ -1,5 +1,5 @@
 """SOIC extension: preserve original 3-device RDF; add four actual TalTech devices, no unverified spatial mapping.
-Run: python SOIC_E6_build_7devices.py /home/amina/Desktop/"Semantic layer"
+Run: python SOIC_E6_build_7devices.py "$EDT_WORKSPACE"
 Inputs: extracted source directories taltech_extracted and taltech_rdf_graph_corrected
 Outputs: taltech_7device_extended.nt, extension_source_counts.csv, extension_validation.csv, extension_cq.csv, E6_manifest.json. SHACL is NOT executed here.
 """

@@ -1,5 +1,5 @@
 """SOIC E8 — controlled SHACL fault injection on seven-device TalTech sample.
-Source graph remains read-only. Run: python SOIC_E8_runner.py /home/amina/Desktop/'Semantic layer'
+Source graph remains read-only. Run: python SOIC_E8_runner.py "$EDT_WORKSPACE"
 """
 from pathlib import Path
 from collections import defaultdict

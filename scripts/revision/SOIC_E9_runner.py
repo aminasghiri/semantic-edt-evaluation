@@ -1,6 +1,6 @@
 """SOIC E9 — SPARQL CQ1–CQ5 on the real seven-device RDF graph.
 Preserves historical CQ3 (requires spatial context), adds CQ3_EXT (OPTIONAL).
-No inferred location. Read-only graph. Run: python SOIC_E9_runner.py '/home/amina/Desktop/Semantic layer'
+No inferred location. Read-only graph. Run: python SOIC_E9_runner.py "$EDT_WORKSPACE"
 """
 from pathlib import Path
 from collections import Counter

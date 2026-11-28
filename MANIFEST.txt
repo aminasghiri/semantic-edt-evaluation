@@ -12,7 +12,7 @@ notebooks/revision/SOIC_E13_SCALABILITE_7_DISPOSITIFS.ipynb	24525 bytes
 notebooks/revision/SOIC_E14R_OPTIMISATION_SHACL_V3_7_DISPOSITIFS.ipynb	17387 bytes
 notebooks/revision/SOIC_E15_DIAGNOSTIC_SEMANTIQUE_7_DISPOSITIFS.ipynb	11784 bytes
 notebooks/revision/SOIC_E16_AUDIT_UUID_IFC_7_DISPOSITIFS.ipynb	7050 bytes
-notebooks/revision/SOIC_E3B_SHACL_CORRECTION_F1_F10.ipynb	22017 bytes
+notebooks/revision/SOIC_E3B_SHACL_CORRECTION_F1_F10.ipynb	21997 bytes
 notebooks/revision/SOIC_E3C_Validation_Semantique.ipynb	17268 bytes
 notebooks/revision/SOIC_E6_7_DISPOSITIFS_COMPLET.ipynb	8157 bytes
 notebooks/revision/SOIC_E7B_AUDIT_SEMANTIQUE_7_DISPOSITIFS.ipynb	10989 bytes
@@ -117,7 +117,7 @@ outputs/revision/E9/E9_graph_counts.json	263 bytes
 outputs/revision/E9/E9_manifest.json	1405 bytes
 outputs/revision/E9/E9_per_device.csv	1036 bytes
 outputs/revision/E9/E9_query_summary.csv	442 bytes
-outputs/revision/README.md	978 bytes
+outputs/revision/README.md	1518 bytes
 outputs/revision/SHA256SUMS.txt	10620 bytes
 queries/CQ1.rq	586 bytes
 queries/CQ2.rq	574 bytes
@@ -135,14 +135,14 @@ queries/revision/CQ7_POINT_DEVICE.rq	522 bytes
 requirements.txt	95 bytes
 scripts/revision/SOIC_E10_runner.py	15561 bytes
 scripts/revision/SOIC_E11_runner.py	13128 bytes
-scripts/revision/SOIC_E12_runner.py	13794 bytes
+scripts/revision/SOIC_E12_runner.py	13774 bytes
 scripts/revision/SOIC_E13_runner.py	7443 bytes
 scripts/revision/SOIC_E14_runner.py	10092 bytes
 scripts/revision/SOIC_E15_runner.py	13173 bytes
-scripts/revision/SOIC_E6_build_7devices.py	7715 bytes
+scripts/revision/SOIC_E6_build_7devices.py	7695 bytes
 scripts/revision/SOIC_E7_validation_runner.py	2689 bytes
-scripts/revision/SOIC_E8_runner.py	11587 bytes
-scripts/revision/SOIC_E9_runner.py	11076 bytes
+scripts/revision/SOIC_E8_runner.py	11567 bytes
+scripts/revision/SOIC_E9_runner.py	11056 bytes
 shapes/SOIC_E14_SHACL_v3_optimized.ttl	8938 bytes
 shapes/SOIC_E7_7devices_SHACL_v2.ttl	5810 bytes
 shapes/SOIC_E7_7devices_SHACL_v3.ttl	8484 bytes

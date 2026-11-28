@@ -1,5 +1,5 @@
 """E12 — paired SHACL vs Pandas fault validation; exact E8 mutation scenarios.
-Run: python SOIC_E12_runner.py '/home/amina/Desktop/Semantic layer'
+Run: python SOIC_E12_runner.py "$EDT_WORKSPACE"
 This is a rule-equivalent comparator, NOT a CSV-only automatic semantic discovery system.
 """
 from pathlib import Path
